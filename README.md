@@ -21,9 +21,6 @@ The program opens an `InputStream` directly from the URL. This stream acts as a 
 ## 📋 Expected result
 A new file `image01.png` appears in the project folder. When opened, it displays a valid PNG image.
 
-## 💻 Code Example
-
-Project Structure:
 ```text
 Image successfully downloaded: image01.png
 ```
